@@ -1,3 +1,9 @@
+## Next Release
+**Installer**
+* Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
+
+## 1.beta
+
 **Smuggler Faction**
 * Resprited structures, and cameos:
   * Construction Yard
