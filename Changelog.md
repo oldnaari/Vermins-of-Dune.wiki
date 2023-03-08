@@ -2,7 +2,7 @@
 
 **Installer**
 - [x] Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
-- [ ] Find out a better way for storing data game data online
+- [ ] Find out a better way for storing game data online
 
 **Other Fixes**
 - [x] Change the mistake in the word "scavenger"
