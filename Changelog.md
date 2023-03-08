@@ -5,7 +5,7 @@
 - [ ] Find out a better way for storing data game data online
 
 **Other Fixes**
-- [ ] Change the mistake in the word "scavenger"
+- [x] Change the mistake in the word "scavenger"
 
 ## 1.beta
 
