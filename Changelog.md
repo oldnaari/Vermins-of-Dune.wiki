@@ -4,9 +4,11 @@
 - [x] Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
 - [ ] Find out a better way for storing game data online
 
+**Sprite Polishes**
+- [x] Palace Sprite
+- [x] Loading Screen
+
 **Other Fixes**
-- [x] Minor changes to the Palace sprite
-- [x] Minor changes to the Loading Screen Image
 - [x] Enhance Encyclopedia Entries.
 - [x] Change the mistake in the word "scavenger".
 
