@@ -5,7 +5,8 @@
 - [ ] Find out a better way for storing game data online
 
 **Other Fixes**
-- [x] Change the mistake in the word "scavenger"
+- [x] Change the mistake in the word "scavenger".
+- [x] Enhance Encyclopedia Entries.
 
 ## 1.beta
 
