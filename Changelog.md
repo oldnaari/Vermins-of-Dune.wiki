@@ -6,6 +6,7 @@
 
 **Other Fixes**
 - [x] Minor changes to the Palace sprite
+- [x] Minor changes to the Loading Screen Image
 - [x] Enhance Encyclopedia Entries.
 - [x] Change the mistake in the word "scavenger".
 
