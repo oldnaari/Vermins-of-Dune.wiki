@@ -27,6 +27,7 @@
 - [x] Add Shuttle (High-Tech Factory Unit)
   * A unit that can deliver infantry quickly on long distances
   * When the shuttle is destroyed it drops the infantry units it contains
+  * It can run over infantry units, despite being produced from the light factory
 - [x] Add Scavenger (IX Research Center Unit)
   * Has a custom ability to convert damage to resources
   * The amount of resources is proportional to the damage dealt, and the target cost.
@@ -43,6 +44,7 @@
 
 **Other Changes**
 - [x] Change Loading Screen 
+- [x] Double Engineer unit weight, so only one can be carried by a shuttle.
 
 **Installer**
 - [x] Using ppmsite to host game resources.
