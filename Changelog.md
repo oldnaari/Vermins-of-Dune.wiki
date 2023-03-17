@@ -5,8 +5,9 @@
 - [ ] Find out a better way for storing game data online
 
 **Other Fixes**
-- [x] Change the mistake in the word "scavenger".
+- [x] Minor changes to the Palace sprite
 - [x] Enhance Encyclopedia Entries.
+- [x] Change the mistake in the word "scavenger".
 
 ## 1.beta
 
