@@ -2,9 +2,11 @@
 
 **Installer**
 - [x] Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
-- [x] The mirror file is moved to GitHub, and added another mirror link. This should make the game installation smoother.
+- [x] The list of mirror files is now moved to GitHub. 
+- [x] Added another mirror for quick installation data.
 
 **Sprite Polishes**
+- [x] Radar Animation for Outpost
 - [x] Palace Sprite
 - [x] Loading Screen
 
