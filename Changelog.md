@@ -12,7 +12,7 @@
 
 **Other Fixes**
 - [x] Enhance Encyclopedia Entries.
-- [x] Change the mistake in the word "scavenger".
+- [x] Fix the misspelling in the word "scavenger".
 
 ## 1.beta
 
