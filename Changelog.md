@@ -13,6 +13,7 @@
 **Other Fixes**
 - [x] Enhance Encyclopedia Entries.
 - [x] Fix the misspelling in the word "scavenger".
+- [x] Custom map folder is now relocated to `d2k_smugglers/1.0.0` instead of `d2k/{DEV_VERSION}`
 
 ## 1.beta
 
