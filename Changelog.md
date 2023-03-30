@@ -10,6 +10,10 @@
 - [x] Palace Sprite
 - [x] Loading Screen
 
+**Audio Polishes**
+- [x] Fixed ATK_SCAVENGER.WAV being stereo. That caused the sound to not fade down with distance.
+- [x] Compressed SI_* sound, so the gain doesn't fluctuate much between the quotes.
+
 **Other Fixes**
 - [x] Enhance Encyclopedia Entries.
 - [x] Fix the misspelling in the word "scavenger".
