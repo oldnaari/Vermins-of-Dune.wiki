@@ -1,23 +1,24 @@
-## Next Release Plans
+## 1.0.0
 
-**Installer**
-- [x] Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
-- [x] The list of mirror files is now moved to GitHub. 
-- [x] Added another mirror for quick installation data.
+**Balance**
+- [x] Nerfed scavenger hit-points
+- [x] Add a target region preview for Operation Vulture 
+- [x] The shuttles should now drop units when destroyed. (Will be fully working with next version of OpenRA engine)
 
-**Sprite Polishes**
+**Visual and Audio fixes**
 - [x] Radar Animation for Outpost
 - [x] Palace Sprite
 - [x] Loading Screen
-
-**Audio Polishes**
 - [x] Fixed ATK_SCAVENGER.WAV being stereo. That caused the sound to not fade down with distance.
 - [x] Compressed SI_* sound, so the gain doesn't fluctuate much between the quotes.
 
 **Other Fixes**
+- [x] Fix an issue that prevented building for Linux. (huge thanks to [@penev](https://github.com/penev92), [@pchote](https://github.com/pchote) [@Mailaender](https://github.com/Mailaender))
 - [x] Enhance Encyclopedia Entries.
 - [x] Fix the misspelling in the word "scavenger".
 - [x] Custom map folder is now relocated to `d2k_smugglers/1.0.0` instead of `d2k/{DEV_VERSION}`
+- [x] The list of mirror files is now moved to GitHub. 
+- [x] Added another mirror for quick installation data.
 
 ## 1.beta
 
