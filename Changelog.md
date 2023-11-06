@@ -1,3 +1,14 @@
+## 1.0.1
+
+**New Content**
+- [x] Added a new building - **Monument** the first one in the **Cultural Building** category. This building is not buildable and currently can be found only during campaign missions. The Monument is an Atreides building that unlocks building grenadiers. In the campaign, they attract Atreides pilgrims, that will support the Atreides on the battlefield.
+
+**Balance**
+- [x] Fremen can now slowly regenerate health
+
+**Other Fixes**
+- [x] Fix Smuggler Faction skirmish description containing wrong information
+
 ## 1.0.0
 
 **Balance**
@@ -20,7 +31,7 @@
 - [x] The list of mirror files is now moved to GitHub. 
 - [x] Added another mirror for quick installation data.
 
-## 1.beta
+### 1.beta
 
 **Smuggler Faction**
 - [x] Resprited structures, and cameos:
